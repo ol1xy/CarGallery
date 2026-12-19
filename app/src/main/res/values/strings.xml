@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">CarGallery</string>
+    <string name="btn_change">Следующая машина</string>
+    <string-array name="pictures">
+        <item>car1</item>
+        <item>car2</item>
+        <item>car3</item>
+    </string-array>
 </resources>
